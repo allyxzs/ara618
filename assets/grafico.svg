@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#8a5a33"/>
+<defs><pattern id="furos" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="3.2" fill="#5d3a1e"/></pattern></defs>
+<rect width="820" height="460" fill="url(#furos)"/>
+<rect x="30" y="24" width="760" height="412" rx="10" fill="#f7ead2" opacity="0.96"/>
+<text x="410" y="62" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#3b2412">ARA 618 · Ponte GitHub — cartões por coluna</text>
+<text x="410" y="88" text-anchor="middle" font-family="monospace" font-size="14" fill="#6b4a2a">exemplo/oficina-demo · referência 2026-12-15 · 26 cartões</text>
+<rect x="90" y="282" width="86" height="98" rx="4" fill="#c96f2e"/>
+<circle cx="133" cy="268" r="6" fill="#c0392b"/>
+<text x="133" y="252" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#3b2412">4</text>
+<text x="133" y="406" text-anchor="middle" font-family="monospace" font-size="15" fill="#3b2412">Triagem</text>
+<rect x="230" y="233" width="86" height="147" rx="4" fill="#2e7d5b"/>
+<circle cx="273" cy="219" r="6" fill="#c0392b"/>
+<text x="273" y="203" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#3b2412">6</text>
+<text x="273" y="406" text-anchor="middle" font-family="monospace" font-size="15" fill="#3b2412">Fazendo</text>
+<rect x="370" y="306" width="86" height="74" rx="4" fill="#7a4fa3"/>
+<circle cx="413" cy="292" r="6" fill="#c0392b"/>
+<text x="413" y="276" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#3b2412">3</text>
+<text x="413" y="406" text-anchor="middle" font-family="monospace" font-size="15" fill="#3b2412">Revisão</text>
+<rect x="510" y="331" width="86" height="49" rx="4" fill="#b8860b"/>
+<circle cx="553" cy="317" r="6" fill="#c0392b"/>
+<text x="553" y="301" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#3b2412">2</text>
+<text x="553" y="406" text-anchor="middle" font-family="monospace" font-size="15" fill="#3b2412">Pronto</text>
+<rect x="650" y="110" width="86" height="270" rx="4" fill="#4a5568"/>
+<circle cx="693" cy="96" r="6" fill="#c0392b"/>
+<text x="693" y="80" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#3b2412">11</text>
+<text x="693" y="406" text-anchor="middle" font-family="monospace" font-size="15" fill="#3b2412">Concluído</text>
+<line x1="60" y1="380" x2="760" y2="380" stroke="#8a5a33" stroke-width="3"/>
+<text x="410" y="428" text-anchor="middle" font-family="monospace" font-size="13" fill="#6b4a2a">parados &gt;30d: 4 · revisões pendentes: 4 · cadência de releases: 25 dias</text>
+</svg>
