@@ -1,0 +1,590 @@
+{
+  "exportado_em": "2026-12-15T12:00:00Z",
+  "issues": [
+    {
+      "assignees": [
+        {
+          "login": "marina"
+        }
+      ],
+      "closed_at": null,
+      "comments": 8,
+      "created_at": "2026-11-20T09:00:00Z",
+      "labels": [
+        {
+          "name": "bug"
+        },
+        {
+          "name": "prioridade-alta"
+        }
+      ],
+      "number": 101,
+      "state": "open",
+      "title": "Login falha no Safari",
+      "updated_at": "2026-12-14T16:00:00Z",
+      "user": {
+        "login": "ana-dev"
+      }
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 3,
+      "created_at": "2026-12-10T10:00:00Z",
+      "labels": [
+        {
+          "name": "enhancement"
+        }
+      ],
+      "number": 102,
+      "state": "open",
+      "title": "Exportar relatório em PDF",
+      "updated_at": "2026-12-12T11:00:00Z",
+      "user": {
+        "login": "bruno"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "carla"
+        }
+      ],
+      "closed_at": null,
+      "comments": 2,
+      "created_at": "2026-10-01T09:00:00Z",
+      "labels": [
+        {
+          "name": "docs"
+        }
+      ],
+      "number": 103,
+      "state": "open",
+      "title": "Documentar API de webhooks",
+      "updated_at": "2026-11-01T09:00:00Z",
+      "user": {
+        "login": "carla"
+      }
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 12,
+      "created_at": "2026-09-15T09:00:00Z",
+      "labels": [
+        {
+          "name": "bug"
+        }
+      ],
+      "number": 104,
+      "state": "open",
+      "title": "Crash ao importar CSV grande",
+      "updated_at": "2026-10-20T09:00:00Z",
+      "user": {
+        "login": "diego"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "bruno"
+        }
+      ],
+      "closed_at": "2026-11-21T09:00:00Z",
+      "comments": 5,
+      "created_at": "2026-11-01T09:00:00Z",
+      "labels": [
+        {
+          "name": "enhancement"
+        }
+      ],
+      "number": 105,
+      "state": "closed",
+      "title": "Modo escuro no painel",
+      "updated_at": "2026-11-21T09:00:00Z",
+      "user": {
+        "login": "ana-dev"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "marina"
+        }
+      ],
+      "closed_at": "2026-12-06T09:00:00Z",
+      "comments": 4,
+      "created_at": "2026-12-01T09:00:00Z",
+      "labels": [
+        {
+          "name": "bug"
+        }
+      ],
+      "number": 106,
+      "state": "closed",
+      "title": "Corrigir fuso no agendamento",
+      "updated_at": "2026-12-06T09:00:00Z",
+      "user": {
+        "login": "marina"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "ana-dev"
+        }
+      ],
+      "closed_at": null,
+      "comments": 6,
+      "created_at": "2026-12-05T09:00:00Z",
+      "labels": [
+        {
+          "name": "a11y"
+        },
+        {
+          "name": "enhancement"
+        }
+      ],
+      "number": 107,
+      "state": "open",
+      "title": "Acessibilidade: foco visível",
+      "updated_at": "2026-12-13T09:00:00Z",
+      "user": {
+        "login": "carla"
+      }
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 1,
+      "created_at": "2026-12-14T09:00:00Z",
+      "labels": [
+        {
+          "name": "question"
+        }
+      ],
+      "number": 108,
+      "state": "open",
+      "title": "Pergunta: limite de requisições",
+      "updated_at": "2026-12-14T15:00:00Z",
+      "user": {
+        "login": "diego"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "diego"
+        }
+      ],
+      "closed_at": null,
+      "comments": 0,
+      "created_at": "2026-11-25T09:00:00Z",
+      "labels": [
+        {
+          "name": "maintenance"
+        }
+      ],
+      "number": 109,
+      "state": "open",
+      "title": "Atualizar dependência do parser",
+      "updated_at": "2026-11-28T09:00:00Z",
+      "user": {
+        "login": "bruno"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "marina"
+        },
+        {
+          "login": "bruno"
+        }
+      ],
+      "closed_at": null,
+      "comments": 9,
+      "created_at": "2026-12-12T09:00:00Z",
+      "labels": [
+        {
+          "name": "bug"
+        },
+        {
+          "name": "prioridade-alta"
+        }
+      ],
+      "number": 110,
+      "state": "open",
+      "title": "Erro 500 em anexos maiores que 10 MB",
+      "updated_at": "2026-12-15T08:00:00Z",
+      "user": {
+        "login": "ana-dev"
+      }
+    },
+    {
+      "assignees": [
+        {
+          "login": "carla"
+        }
+      ],
+      "closed_at": "2026-11-09T09:00:00Z",
+      "comments": 7,
+      "created_at": "2026-10-10T09:00:00Z",
+      "labels": [
+        {
+          "name": "i18n"
+        }
+      ],
+      "number": 111,
+      "state": "closed",
+      "title": "Tradução pt-BR do onboarding",
+      "updated_at": "2026-11-09T09:00:00Z",
+      "user": {
+        "login": "carla"
+      }
+    },
+    {
+      "assignees": [],
+      "closed_at": null,
+      "comments": 4,
+      "created_at": "2026-08-20T09:00:00Z",
+      "labels": [
+        {
+          "name": "performance"
+        }
+      ],
+      "number": 112,
+      "state": "open",
+      "title": "Cache de imagens antigas",
+      "updated_at": "2026-09-30T09:00:00Z",
+      "user": {
+        "login": "bruno"
+      }
+    }
+  ],
+  "pull_requests": [
+    {
+      "additions": 84,
+      "changed_files": 6,
+      "closed_at": null,
+      "comments": 2,
+      "created_at": "2026-12-13T09:00:00Z",
+      "deletions": 21,
+      "draft": false,
+      "labels": [
+        {
+          "name": "bug"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 201,
+      "requested_reviewers": [
+        {
+          "login": "ana-dev"
+        },
+        {
+          "login": "carla"
+        }
+      ],
+      "reviews": [],
+      "state": "open",
+      "title": "Corrige login no Safari",
+      "updated_at": "2026-12-14T09:00:00Z",
+      "user": {
+        "login": "marina"
+      }
+    },
+    {
+      "additions": 340,
+      "changed_files": 9,
+      "closed_at": null,
+      "comments": 1,
+      "created_at": "2026-12-11T09:00:00Z",
+      "deletions": 12,
+      "draft": true,
+      "labels": [
+        {
+          "name": "enhancement"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 202,
+      "requested_reviewers": [],
+      "reviews": [],
+      "state": "open",
+      "title": "Rascunho: exportação em PDF",
+      "updated_at": "2026-12-12T09:00:00Z",
+      "user": {
+        "login": "bruno"
+      }
+    },
+    {
+      "additions": 210,
+      "changed_files": 4,
+      "closed_at": null,
+      "comments": 5,
+      "created_at": "2026-11-02T09:00:00Z",
+      "deletions": 30,
+      "draft": false,
+      "labels": [
+        {
+          "name": "docs"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 203,
+      "requested_reviewers": [
+        {
+          "login": "diego"
+        }
+      ],
+      "reviews": [
+        {
+          "state": "CHANGES_REQUESTED",
+          "user": {
+            "login": "diego"
+          }
+        }
+      ],
+      "state": "open",
+      "title": "Docs de webhooks com exemplos",
+      "updated_at": "2026-11-05T09:00:00Z",
+      "user": {
+        "login": "carla"
+      }
+    },
+    {
+      "additions": 156,
+      "changed_files": 11,
+      "closed_at": null,
+      "comments": 3,
+      "created_at": "2026-12-08T09:00:00Z",
+      "deletions": 44,
+      "draft": false,
+      "labels": [
+        {
+          "name": "a11y"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 204,
+      "requested_reviewers": [
+        {
+          "login": "carla"
+        }
+      ],
+      "reviews": [
+        {
+          "state": "APPROVED",
+          "user": {
+            "login": "carla"
+          }
+        }
+      ],
+      "state": "open",
+      "title": "Foco visível e contraste",
+      "updated_at": "2026-12-14T09:00:00Z",
+      "user": {
+        "login": "ana-dev"
+      }
+    },
+    {
+      "additions": 48,
+      "changed_files": 3,
+      "closed_at": "2026-12-06T09:00:00Z",
+      "comments": 2,
+      "created_at": "2026-12-03T09:00:00Z",
+      "deletions": 19,
+      "draft": false,
+      "labels": [
+        {
+          "name": "bug"
+        }
+      ],
+      "merged": true,
+      "merged_at": "2026-12-06T09:00:00Z",
+      "number": 205,
+      "requested_reviewers": [],
+      "reviews": [
+        {
+          "state": "APPROVED",
+          "user": {
+            "login": "ana-dev"
+          }
+        }
+      ],
+      "state": "closed",
+      "title": "Corrige fuso do agendamento",
+      "updated_at": "2026-12-06T09:00:00Z",
+      "user": {
+        "login": "marina"
+      }
+    },
+    {
+      "additions": 620,
+      "changed_files": 23,
+      "closed_at": "2026-11-21T09:00:00Z",
+      "comments": 6,
+      "created_at": "2026-11-10T09:00:00Z",
+      "deletions": 180,
+      "draft": false,
+      "labels": [
+        {
+          "name": "enhancement"
+        }
+      ],
+      "merged": true,
+      "merged_at": "2026-11-21T09:00:00Z",
+      "number": 206,
+      "requested_reviewers": [],
+      "reviews": [
+        {
+          "state": "APPROVED",
+          "user": {
+            "login": "ana-dev"
+          }
+        }
+      ],
+      "state": "closed",
+      "title": "Modo escuro no painel",
+      "updated_at": "2026-11-21T09:00:00Z",
+      "user": {
+        "login": "bruno"
+      }
+    },
+    {
+      "additions": 90,
+      "changed_files": 5,
+      "closed_at": "2026-10-19T09:00:00Z",
+      "comments": 4,
+      "created_at": "2026-10-05T09:00:00Z",
+      "deletions": 90,
+      "draft": false,
+      "labels": [
+        {
+          "name": "performance"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 207,
+      "requested_reviewers": [],
+      "reviews": [],
+      "state": "closed",
+      "title": "Experimento de cache",
+      "updated_at": "2026-10-19T09:00:00Z",
+      "user": {
+        "login": "diego"
+      }
+    },
+    {
+      "additions": 67,
+      "changed_files": 4,
+      "closed_at": null,
+      "comments": 1,
+      "created_at": "2026-12-14T09:00:00Z",
+      "deletions": 14,
+      "draft": false,
+      "labels": [
+        {
+          "name": "bug"
+        }
+      ],
+      "merged": false,
+      "merged_at": null,
+      "number": 208,
+      "requested_reviewers": [
+        {
+          "login": "ana-dev"
+        }
+      ],
+      "reviews": [
+        {
+          "state": "COMMENTED",
+          "user": {
+            "login": "ana-dev"
+          }
+        }
+      ],
+      "state": "open",
+      "title": "Limite de anexos com mensagem clara",
+      "updated_at": "2026-12-15T07:00:00Z",
+      "user": {
+        "login": "marina"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "author": {
+        "login": "marina"
+      },
+      "created_at": "2026-09-01T09:00:00Z",
+      "draft": false,
+      "name": "Primeira versão estável",
+      "prerelease": false,
+      "published_at": "2026-09-01T12:00:00Z",
+      "tag_name": "v1.0.0"
+    },
+    {
+      "author": {
+        "login": "bruno"
+      },
+      "created_at": "2026-10-01T09:00:00Z",
+      "draft": false,
+      "name": "Relatórios",
+      "prerelease": false,
+      "published_at": "2026-10-01T12:00:00Z",
+      "tag_name": "v1.1.0"
+    },
+    {
+      "author": {
+        "login": "carla"
+      },
+      "created_at": "2026-10-22T09:00:00Z",
+      "draft": false,
+      "name": "Webhooks",
+      "prerelease": false,
+      "published_at": "2026-10-22T12:00:00Z",
+      "tag_name": "v1.2.0"
+    },
+    {
+      "author": {
+        "login": "bruno"
+      },
+      "created_at": "2026-11-21T09:00:00Z",
+      "draft": false,
+      "name": "Modo escuro",
+      "prerelease": false,
+      "published_at": "2026-11-21T12:00:00Z",
+      "tag_name": "v1.3.0"
+    },
+    {
+      "author": {
+        "login": "marina"
+      },
+      "created_at": "2026-12-10T09:00:00Z",
+      "draft": false,
+      "name": "Candidata a 1.4",
+      "prerelease": true,
+      "published_at": "2026-12-10T12:00:00Z",
+      "tag_name": "v1.4.0-rc.1"
+    },
+    {
+      "author": {
+        "login": "marina"
+      },
+      "created_at": "2026-12-14T09:00:00Z",
+      "draft": true,
+      "name": "Anexos e acessibilidade",
+      "prerelease": false,
+      "published_at": null,
+      "tag_name": "v1.4.0"
+    }
+  ],
+  "repo": "exemplo/oficina-demo"
+}
